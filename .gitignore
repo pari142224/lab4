@@ -1,0 +1,42 @@
+# Python cache & build artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Jupyter/Colab checkpoints
+.ipynb_checkpoints/
+
+# Model files (don’t push trained models)
+*.joblib
+*.pkl
+
+# Plots & generated images
+*.png
+
+# Logs & temporary files
+*.log
+*.tmp
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE/editor files
+.vscode/
+.idea/
+
+# Secrets (if any)
+*.env
+secrets.txt
+
+# Dummy test file (to confirm ignore works)
+dummy_file.txt
